@@ -1,0 +1,301 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+
+.heading
+{
+  text-align: center;
+  font-size: 2.5rem;
+  margin-top: 50px;
+  font-family:  Calibri;
+  
+}
+
+.sub-heading
+{
+  text-align: center;
+  margin-top: 20px;
+  font-family: Arial;
+  
+}
+
+
+.bg-color-change
+{
+   background-color: black;
+   color:white;
+}
+
+/********************************/
+.body-section
+{
+  width: 800px;
+  height:700px;
+  margin-left: 25px;
+  margin-top: 200px;
+  background-color: white;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+  box-shadow:  0px 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+
+.body-section-image
+{
+  width:800px;
+  height:293px;
+  background-image: url("/public/woods.jpg") ;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+
+/*************************************/
+
+.title-card-writing
+{
+  margin: 15px;
+  font-family: Calibri;
+  
+}
+
+.color-change
+{
+  color:gray;
+}
+
+.about
+{
+
+  font-family: Raleway;
+  margin: 15px;
+  font-size: larger;
+}
+
+
+
+.bottom-section
+{
+width:800px;
+height: 80px;
+display: flex;
+align-items: center;
+align-content: end;
+
+}
+
+.button
+{
+  margin: 15px;
+  width: 160px;
+  height:70px;
+  border: 1px solid;
+  border-color: rgb(189, 184, 184);
+  text-align: center;
+  padding: 20px;
+  font-family: cursive;
+  
+}
+p1
+{
+   font-size: small;
+}
+
+
+
+.comments
+{
+  margin-left: 480px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  margin-right: 10px;
+}
+
+.count{
+   width:25px;
+   height:25px;
+   background-color: black;
+   color: white;
+   text-align: center;
+   border-radius: 100%;
+   
+}
+/******************Card********************/
+
+.card{
+   width: 470px;
+   height:600px;
+   margin-right: 25px;
+   position: relative;
+   top:-700px;
+   float: left;
+   box-shadow:  0px 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+#blog-card{
+margin-left: 25px;
+width: 803px;
+height:700px;
+margin-top: 725px;
+box-shadow:  0px 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.title-card-writings{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow','Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif Arial, sans-serif;
+}
+
+#headers{
+   
+  margin-top: 40px;
+  
+  
+}
+.card-header{
+  font-family: "Raleway", sans-serif;
+}
+
+.editings{
+ float: left;
+ 
+
+
+}
+.positions-I{
+  position: relative;
+  top: -10px;
+  right: -22px;
+  font-family: "Raleway", sans-serif;
+  
+}
+.positions-II{
+  position: relative;
+  top: -10px;
+  right: -22px;
+  font-family: "Raleway", sans-serif;
+  
+}
+.positions-III{
+  position: relative;
+  top: -10px;
+  right: -17px;
+  font-family: "Raleway", sans-serif;
+  
+}
+.positions-IV{
+  position: relative;
+  top: -10px;
+  right: -21px;
+  font-family: "Raleway", sans-serif;
+  
+}
+
+
+.position-I{
+  position: relative;
+  bottom: -10px;
+  left:-60px;
+  font-size: small;
+
+}
+.position-II{
+  position: relative;
+  bottom: -10px;
+  left:-75px;
+  font-size: small;
+
+}
+.position-III{
+  position: relative;
+  bottom: -10px;
+  left:-82px;
+  font-size: small;
+
+}
+
+  
+.position-IV{
+  position: relative;
+  bottom: -10px;
+  left:-56px;
+  font-size: small;
+
+}
+
+  
+#tags{
+
+  margin-top: 50px;
+  float: right;
+}
+
+.travel{
+  background-color: black;
+  color: white;
+}
+
+.color-changes{
+  background-color: rgb(207, 202, 202);
+
+
+}
+
+/*****FOOTER*******/
+.footer{
+
+  width:1351px;
+  height:300px;
+  background-color: grey;
+  float: left;
+}
+
+.btn-1{
+  width:110px;
+  height:50px;
+  background-color: #42393928;
+  color: white;
+  border-color: gray;
+  font-size: large;
+  margin-top: 50px;
+  margin-left: 25px;
+}
+
+.btn-1:hover{
+  
+   background-color:white ;
+   color: black;
+   cursor: no-drop;
+}
+
+.btn-2{
+  width:110px;
+  height:50px;
+  background-color:black;
+  color: white;
+  border: none;
+   
+}
+
+
+.btn-2:hover{
+  
+   background-color:white ;
+   color: black;
+   cursor: no-drop;
+}
+
+.link{
+   color: white;
+   margin-top: 50px;
+   margin-left: 30px;
+   font-size: 20px;
+}
+
+.underline{
+
+text-decoration: underline;
+
+}
